@@ -1,1 +1,1 @@
-# lamda: Geometry Dash Reinforcement Learning
+# lambda: Geometry Dash Reinforcement Learning
